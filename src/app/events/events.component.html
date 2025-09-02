@@ -1,0 +1,24 @@
+<div class="parent">
+    <div class="input">
+        <h2><u>Enter Your Details Here</u> </h2>
+        <input type="text" value={{name}} name="user_name" id="" placeholder="Enter your name here" #username
+            (input)="setName($event)">
+        <button (click)="setNamebyButton(username.value)">Save Name</button>
+        <button (click)="setNamebyButton('')">Reset</button>
+        <button (click)="generate('name')">Generate</button>
+        <br>
+        <br>
+        <input #userEmail type="email" value={{email}} (input)="setEmail($event)" name="user_email" id=""
+            placeholder="Enter your Email here">
+        <button (click)="setEmailbyButton(userEmail.value)">Save email</button>
+        <button (click)="setEmailbyButton('')">Reset email</button>
+        <button (click)="generate('email')">Generate</button>
+
+    </div>
+    <div class="profile">
+        <h2><u> Profile </u> </h2>
+        <h4><u>Name:</u> {{name}}</h4>
+        <h4><u>Email:</u> {{email}}</h4>
+
+    </div>
+</div>

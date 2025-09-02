@@ -1,0 +1,11 @@
+<div>
+    <p>The Counter Value is now {{count}}</p>
+    <button (click)="handle_counter('+')">+</button>
+    <button (click)="handle_counter('-')" [disabled]="isDisabled" style="margin-left: 1rem;">-</button>
+    <br>
+    <br>
+    <button (click)="handle_counter()">Reset</button>
+    <app-events></app-events>
+
+
+</div>
