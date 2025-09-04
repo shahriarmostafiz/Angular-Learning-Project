@@ -1,0 +1,31 @@
+<table class="table table-bordered">
+    <thead>
+        <tr>
+            <th>Sl</th>
+            <th>Name</th>
+            <th>Email</th>
+            <th>Joined In</th>
+            <th>View</th>
+        </tr>
+    </thead>
+    <tbody>
+
+        @for (user of all_users; track user.id ; ) {
+        <tr id="user.id">
+            <td>{{$index+1}}</td>
+            <td>{{user.name}}</td>
+            <td>{{user.email}}</td>
+            <td>{{user.joined | date:'dd/MM/yyyy'}}</td>
+            <td>
+                <!-- <a [routerLink]="['/user', {id:user?.id}]"> -->
+
+
+                <button class="btn-success" (click)="viewProfile(user.id)">Details </button>
+                <!-- </a> -->
+            </td>
+
+        </tr>
+        }
+
+    </tbody>
+</table>

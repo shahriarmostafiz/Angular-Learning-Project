@@ -2,18 +2,23 @@
   <header>
     <Header-Component></Header-Component>
   </header>
-  <section class="content">
-    <div>
-      <h1 class="text-blue-400 bg-amber-500 ">Hello from Angular Project "{{title}}" by {{name}}</h1>
-    </div>
-    <div>
-      <profile-component></profile-component>
-      <counter></counter>
-    </div>
-    <div class="login">
-      <app-login></app-login>
+  <section class="content" style="padding:1rem 2rem; ">
+
+
+    <div style="margin-top: 1rem;">
+      <router-outlet>
+
+      </router-outlet>
     </div>
   </section>
+  <!-- <profile-component></profile-component>
+      <counter></counter>
+    </div>
+    <div class="conditions">
+      <app-conditionals></app-conditionals>
+    </div>
+    <app-loops></app-loops>
+    <app-todo></app-todo> -->
   <Footer></Footer>
 
 </section>

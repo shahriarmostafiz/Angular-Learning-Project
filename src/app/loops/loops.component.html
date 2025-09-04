@@ -1,0 +1,17 @@
+@for (student of students; track student.id) {
+
+<div style="margin-top: 8px; padding: 1rem; display: flex; justify-content: space-between; align-items: center;">
+    <span>{{student.id}}</span>
+    <span>{{student.name}}</span>
+    <span>{{student.marks}}</span>
+    <button type="button" (click)="getParentsNumber(student.parentsNumber)">
+        Parent Number
+    </button>
+
+</div>
+}
+<div style="display: flex; justify-content: space-between; align-items: center;">
+    @for (url of imageUrls; track url) {
+    <img [src]="url" alt="">
+    }
+</div>

@@ -1,1 +1,57 @@
-<p>conditionals works!</p>
+<select name="" id="" (input)="handleColor($event)">
+
+    <option value="white" selected>White</option>
+    <option value="red">Red</option>
+    <option value="blue">Blue</option>
+    <option value="green">Green</option>
+</select>
+<!-- <div style="width: 100px; height: 100px; background-color: {{currentColor}};">
+
+</div> -->
+@switch (currentColor) {
+@case ('red') {
+<div style="width: 100px; height: 100px; background-color: red;">
+
+</div>
+}
+@case ('green') {
+<div style="width: 100px; height: 100px; background-color: green;">
+
+</div>
+}
+@case ('blue') {
+<div style="width: 100px; height: 100px; background-color: blue;">
+
+</div>
+}
+@default {
+<div style="width: 100px; height: 100px; background-color: white;">
+
+</div>
+}
+}
+
+
+
+
+
+<!-- <button (click)="handleToggle()">{{toggle?'Show Red': 'show Green ' }} </button>
+@if (toggle) {
+<div style="height: 200px; width: 200px; background: green;">
+
+</div>
+}
+@else {
+<div style="height: 200px; width: 200px; background-color: red;">
+
+</div>
+}
+
+@if (togglePressed) {
+<h1>Toggle button is pressed {{togglePressed}} times </h1>
+}
+@else if (!togglePressed) {
+<h1>
+    Button not pressed
+</h1>
+} -->

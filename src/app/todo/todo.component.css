@@ -1,0 +1,15 @@
+.flexbox {
+  display: flex;
+  justify-content: space-between;
+  padding: 1rem;
+}
+.btn {
+  padding: 0.5rem 1rem;
+  background-color: rgba(250, 71, 71, 0.942);
+  border: 0;
+  color: white;
+  font-size: 12px;
+}
+.btn:hover {
+  background-color: rgb(247, 37, 37);
+}

@@ -1,9 +1,15 @@
 <nav
-    style="display: flex; justify-content: space-around; align-items: center; padding: .5rem 1rem; background-color: bisque; color: darkslategrey; font-weight: 600;">
-    <div><a href="#">Home</a></div>
-    <div><a href="#">Info</a></div>
-    <div><a href="#">Login</a></div>
-    <div><a href="#">Signup</a></div>
+    style="display: flex; justify-content: space-around; align-items: center; padding: .5rem 1rem; background-color: rgba(94, 51, 0, 0.997); color: darkslategrey; font-weight: 600;">
+    <div><a routerLink="/" routerLinkActive="active" [routerLinkActiveOptions]="{exact:true}">Home</a></div>
+    <!-- <div><a href="#">Info</a></div> -->
+    <!-- <div><a href="#">Login</a></div> -->
+
+    <div><a routerLink="about" routerLinkActive="active">About</a></div>
+    <div><a routerLink="login" routerLinkActive="active">Login</a></div>
+    <div><a routerLink="todo" routerLinkActive="active">Todo</a></div>
+    <div><a routerLink="counter" routerLinkActive="active">Counter</a></div>
+    <div><a routerLink="users" routerLinkActive="active">Users </a></div>
+    <div><a routerLink="form" routerLinkActive="active">form </a></div>
     <div>{{counter}}</div>
     <div><button (click)="handle_search()">Increase Counter </button></div>
 

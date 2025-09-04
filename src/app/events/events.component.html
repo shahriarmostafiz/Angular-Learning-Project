@@ -1,15 +1,13 @@
 <div class="parent">
     <div class="input">
         <h2><u>Enter Your Details Here</u> </h2>
-        <input type="text" value={{name}} name="user_name" id="" placeholder="Enter your name here" #username
-            (input)="setName($event)">
+        <input type="text" [(ngModel)]="name" placeholder="Enter your name here" #username>
         <button (click)="setNamebyButton(username.value)">Save Name</button>
         <button (click)="setNamebyButton('')">Reset</button>
         <button (click)="generate('name')">Generate</button>
         <br>
         <br>
-        <input #userEmail type="email" value={{email}} (input)="setEmail($event)" name="user_email" id=""
-            placeholder="Enter your Email here">
+        <input #userEmail type="email" [(ngModel)]="email" name="user_email" id="" placeholder="Enter your Email here">
         <button (click)="setEmailbyButton(userEmail.value)">Save email</button>
         <button (click)="setEmailbyButton('')">Reset email</button>
         <button (click)="generate('email')">Generate</button>

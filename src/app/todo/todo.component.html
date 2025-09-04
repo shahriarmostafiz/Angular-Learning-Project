@@ -1,0 +1,20 @@
+<input type="text" [(ngModel)]="task" name="" id="" placeholder="Add Task"> <button type="button"
+    (click)="addTask()">Add Task</button>
+
+@for (task of tasklist; track task.id ;let idx=$index) {
+<div class="flexbox">
+    <span>{{idx+1}}</span>
+    <span>{{task.name}}</span>
+    <button class="btn" (click)="removeTask(task.id)">Mark as Done </button>
+
+</div>
+}
+
+<section id="zoom">
+    <h1 [style.fontSize.px]="fontSize">Text</h1>
+    <button (click)="handleZoom(true)">Zoom In</button>
+
+    <button (click)="handleZoom(false)">Zoom Out</button>
+
+
+</section>
